@@ -1,10 +1,66 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Graduate Research Assistant</title>
+  <meta name="description" content="Your Name, Graduate Research Assistant at the University of Hawaiʻi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Welcome to My Website</h1>
-    <p>Testing.</p>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <span class="name">Your Name</span>
+        <span class="title">Graduate Research Assistant, University of Hawaiʻi</span>
+      </a>
+      <ul class="nav">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="container content">
+      <div class="photo">
+        <!-- Put your photo in an "images" folder named profile.jpg -->
+        <img src="images/profile.jpg" alt="Photo of Your Name"
+             onerror="this.parentNode.textContent='Your photo here';">
+      </div>
+
+      <p>
+        I am a Graduate Research Assistant at the University of Hawaiʻi, working on
+        [your research area]. My work focuses on [one-sentence description of the
+        problems you study and the methods you use].
+      </p>
+      <p>
+        Before joining the University of Hawaiʻi, I [previous degree / experience].
+        Outside of research, I [optional personal note].
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <strong>Your Name</strong><br>
+        Graduate Research Assistant<br>
+        Department of Your Department, University of Hawaiʻi
+      </div>
+      <address>
+        Building Name, Room 000<br>
+        0000 Street Address<br>
+        Honolulu, HI 96822, USA<br>
+        <a href="mailto:yourname@hawaii.edu">yourname@hawaii.edu</a>
+      </address>
+    </div>
+  </footer>
+
 </body>
 </html>
