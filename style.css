@@ -75,6 +75,12 @@ main { flex: 1; padding: 32px 0 72px; }
 }
 .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .content p + p { margin-top: 18px; }
+.section-title {
+  font-size: 1.6rem;
+  margin: 44px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
 
 /* CV */
 .btn {
@@ -100,9 +106,29 @@ main { flex: 1; padding: 32px 0 72px; }
 }
 
 /* Publications */
-.pub-heading { font-size: 1.4rem; margin: 8px 0 16px; }
-.pubs { padding-left: 1.4em; margin-bottom: 40px; }
-.pubs li { margin-bottom: 18px; padding-left: 4px; }
+.pub-heading {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+  margin: 8px 0 20px;
+}
+.pubs { list-style: none; counter-reset: pub; margin-bottom: 44px; }
+.pubs li {
+  counter-increment: pub;
+  position: relative;
+  padding-left: 2em;
+  margin-bottom: 18px;
+}
+.pubs li::before {
+  content: counter(pub) ".";
+  position: absolute;
+  left: 0;
+  color: var(--muted);
+}
 .pubs .status { color: var(--muted); font-style: italic; }
 
 /* ---------- Footer ---------- */
