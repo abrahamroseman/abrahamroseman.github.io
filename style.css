@@ -99,6 +99,12 @@ main { flex: 1; padding: 32px 0 72px; }
   margin-bottom: 4px;
 }
 
+/* Publications */
+.pub-heading { font-size: 1.4rem; margin: 8px 0 16px; }
+.pubs { padding-left: 1.4em; margin-bottom: 40px; }
+.pubs li { margin-bottom: 18px; padding-left: 4px; }
+.pubs .status { color: var(--muted); font-style: italic; }
+
 /* ---------- Footer ---------- */
 .site-footer {
   background: #1d2a33;
